@@ -2,6 +2,18 @@
 
 用于 DeepSeek Harness 的本地大模型实时监控插件。完整说明见 [docs/DETAIL.md](docs/DETAIL.md)。
 
+## 一句话安装
+
+在启用了插件管理工具的 DSH 会话（Standard / PTC / Creator 预设默认启用）中，直接发送这句话：
+
+> 安装这个 DSH 插件：`github:DrWU-MI/dsh-local-llm-monitor#v1.0.1`
+
+English:
+
+> Install this DSH plugin: `github:DrWU-MI/dsh-local-llm-monitor#v1.0.1`
+
+DSH 会从该 GitHub Release 标签下载并启用插件，不需要下载压缩包或手动复制目录。当前安装源是 GitHub 标签，不依赖 npm 登录；尚未发布到 npm，因此不能只写裸包名安装。
+
 快速使用：在 DSH Plugins 中确认「本地大模型监控」已启用。左侧导航会出现「AI部署」入口，点击即可打开填满主区域的自适应仪表盘；对话页面与输入框保持原样。点击齿轮可调整刷新频率、走势窗口、显示密度和告警阈值。
 
 插件会在 Host 侧后台记录趋势：检测到 Ollama 已加载模型后以目标 30 Hz（每秒约 30 次）采样，因此无论是否打开仪表盘，最近约 3 分钟的趋势都会被保留；之后打开「AI部署」会直接看到最近窗口，而不是从空图开始。当前运行模型名、GPU 型号、显存、温度、功耗、token 与速度全部从本机 Ollama API、`nvidia-smi`、系统 CPU/内存与 Ollama 日志实时读取，不含预填的机器或型号数据。

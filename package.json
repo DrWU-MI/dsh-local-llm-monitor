@@ -1,8 +1,24 @@
 {
   "name": "@local/local-llm-monitor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "DSH「AI部署」自适应全屏仪表盘：实时读取本机 Ollama 运行状态、运行中模型名、GPU 遥测与当前请求 token/速度，并在后台记录模型运行期趋势。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "ollama",
+    "local-llm",
+    "monitor"
+  ],
+  "homepage": "https://github.com/DrWU-MI/dsh-local-llm-monitor#readme",
+  "bugs": {
+    "url": "https://github.com/DrWU-MI/dsh-local-llm-monitor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DrWU-MI/dsh-local-llm-monitor.git"
+  },
   "type": "module",
   "exports": {
     ".": "./index.js",
