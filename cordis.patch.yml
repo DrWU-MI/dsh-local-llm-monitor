@@ -1,0 +1,5 @@
+- insert:
+    - id: local-llm-monitor
+      name: '@local/local-llm-monitor'
+      config:
+        ollamaUrl: http://127.0.0.1:11434

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Local LLM monitor",
+    "description": "A responsive full-area dashboard in the DSH AI deploy panel for local Ollama: runtime status, loaded model name, context, CPU/GPU split, VRAM, GPU model, utilization, temperature, power, clocks, current-request token output and live generation speed. Every value comes from the local Ollama API, NVIDIA telemetry, system CPU/memory and Ollama logs. GPU utilization, VRAM, GPU temperature, power, CPU and system memory each have two adjustable alarm thresholds: normal is green, level 1 is yellow, level 2 is red, and level 1 may never exceed level 2. While a model is running, trends are recorded in the background at a 30 Hz target. Numbers and graphics transition smoothly, similar speed readings are briefly held, and the conversation composer stays untouched.",
+    "detail": "docs/DETAIL.md"
+  }
+}

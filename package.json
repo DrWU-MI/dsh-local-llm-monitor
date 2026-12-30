@@ -1,0 +1,33 @@
+{
+  "name": "@local/local-llm-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DSH「AI部署」自适应全屏仪表盘：实时读取本机 Ollama 运行状态、运行中模型名、GPU 遥测与当前请求 token/速度，并在后台记录模型运行期趋势。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

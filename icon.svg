@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Local LLM monitor gauge">
+  <defs>
+    <linearGradient id="llmMonArcA" x1="6" y1="27" x2="30" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3977d6"/>
+      <stop offset="0.62" stop-color="#38a3a5"/>
+      <stop offset="1" stop-color="#4fbd8a"/>
+    </linearGradient>
+  </defs>
+  <path d="M6.2 25.2a12.6 12.6 0 0 1 23.6-1.9" fill="none" stroke="#b8c4d6" stroke-width="3.1" stroke-linecap="round" opacity="0.65"/>
+  <path d="M6.2 25.2a12.6 12.6 0 0 1 19.4-8.4" fill="none" stroke="url(#llmMonArcA)" stroke-width="3.1" stroke-linecap="round"/>
+  <path d="M18.2 24.4l5.1-8.5" fill="none" stroke="#24334a" stroke-width="2.3" stroke-linecap="round"/>
+  <circle cx="18.2" cy="24.4" r="2.5" fill="#24334a"/>
+  <circle cx="18.2" cy="24.4" r="1.05" fill="#e4f2ee"/>
+  <rect x="7.3" y="29" width="3.2" height="2.2" rx="1.1" fill="#3977d6"/>
+  <rect x="12.4" y="28.2" width="3.2" height="3" rx="1.1" fill="#38a3a5"/>
+  <rect x="17.5" y="27.1" width="3.2" height="4.1" rx="1.1" fill="#4fbd8a"/>
+  <rect x="22.6" y="28.9" width="3.2" height="2.3" rx="1.1" fill="#b8c4d6"/>
+</svg>
