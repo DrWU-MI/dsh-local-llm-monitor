@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/local-llm-monitor',
+  id: 'dsh-local-llm-monitor',
   factory(require) {
     const React = require('react')
     const h = React.createElement

@@ -1,4 +1,4 @@
-# @local/local-llm-monitor
+# dsh-local-llm-monitor
 
 用于 DeepSeek Harness 的本地大模型实时监控插件。完整说明见 [docs/DETAIL.md](docs/DETAIL.md)。
 
@@ -6,13 +6,21 @@
 
 在启用了插件管理工具的 DSH 会话（Standard / PTC / Creator 预设默认启用）中，直接发送这句话：
 
-> 安装这个 DSH 插件：`github:DrWU-MI/dsh-local-llm-monitor#v1.0.1`
+> 安装这个 DSH 插件：`dsh-local-llm-monitor@1.1.0`
 
 English:
 
-> Install this DSH plugin: `github:DrWU-MI/dsh-local-llm-monitor#v1.0.1`
+> Install this DSH plugin: `dsh-local-llm-monitor@1.1.0`
 
-DSH 会从该 GitHub Release 标签下载并启用插件，不需要下载压缩包或手动复制目录。当前安装源是 GitHub 标签，不依赖 npm 登录；尚未发布到 npm，因此不能只写裸包名安装。
+插件已发布到 npm 公共仓库。DSH 会按包名从 npm（或其镜像）下载并启用，不需要下载压缩包或手动复制目录。
+
+也可以直接从 GitHub 标签安装：
+
+> 安装这个 DSH 插件：`github:DrWU-MI/dsh-local-llm-monitor#v1.1.0`
+
+English:
+
+> Install this DSH plugin from GitHub: `github:DrWU-MI/dsh-local-llm-monitor#v1.1.0`
 
 快速使用：在 DSH Plugins 中确认「本地大模型监控」已启用。左侧导航会出现「AI部署」入口，点击即可打开填满主区域的自适应仪表盘；对话页面与输入框保持原样。点击齿轮可调整刷新频率、走势窗口、显示密度和告警阈值。
 
