@@ -1,14 +1,17 @@
 {
   "name": "dsh-local-llm-monitor",
-  "version": "1.1.0",
-  "description": "DSH「AI部署」自适应全屏仪表盘：实时读取本机 Ollama 运行状态、运行中模型名、GPU 遥测与当前请求 token/速度，并在后台记录模型运行期趋势。",
+  "version": "1.2.0",
+  "description": "DSH「AI部署」本地大模型运行中心：上下文占用、近似 TTFT 与阶段时间线、停滞检测、Ollama 进程 CPU/RAM、GPU 归属与降频诊断、每核心 CPU、内存压力、模型生命周期、请求错误统计、两级告警历史与 GPU 能效。",
   "keywords": [
     "deepseek-harness",
     "dsh",
     "dsh-plugin",
     "ollama",
     "local-llm",
-    "monitor"
+    "monitor",
+    "telemetry",
+    "nvidia-smi",
+    "ttft"
   ],
   "homepage": "https://github.com/DrWU-MI/dsh-local-llm-monitor#readme",
   "bugs": {
